@@ -1,0 +1,20 @@
+# Crafcik FULL
+CrafcikLauncher is a modern and scalable Minecraft launcher designed to provide a fast, stable and customizable experience.
+
+The project focuses on simplicity, performance and flexibility. It supports multiple Minecraft versions (from alpha to latest releases), mod loaders such as Forge, Fabric and OptiFine, and advanced configuration options.
+
+Main goals:
+- Provide a clean and intuitive interface
+- Ensure high performance and stability
+- Support modding and customization
+- Enable easy management of game instances
+- Deliver a reliable and responsible user experience
+
+Features:
+- Multi-version support (Alpha, Beta, Release)
+- Mod loader integration (Forge, Fabric, OptiFine)
+- Instance management system
+- Custom profiles and settings
+- Automatic updates and version control
+
+This project is built with a focus on quality, responsibility and long-term development.
